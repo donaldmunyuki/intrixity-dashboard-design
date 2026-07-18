@@ -368,7 +368,7 @@ npm run lint
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 src/
@@ -482,4 +482,4 @@ For issues, questions, or suggestions, please:
 
 ---
 
-**Happy coding! **
+**Happy coding!**
