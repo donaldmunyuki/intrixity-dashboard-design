@@ -211,7 +211,7 @@ Consistent data across all views. Single source of truth for time ranges.
 
 ---
 
-## 📈 Performance Metrics
+## Performance Metrics
 
 ### Lighthouse Scores
 
@@ -261,18 +261,18 @@ Total: 120KB ✓
 
 ### Core Dashboard Features
 
-- 📊 **Real-time Overview Cards** - Balance, spending, savings, and goals at a glance
-- 💰 **Wallet Management** - Multi-currency support and wallet tracking
-- 📈 **Cash Flow Analytics** - Interactive charts with time-range filters
-- 📋 **Recent Activities** - Transaction history with detailed records
-- 📑 **Transaction Management** - Detailed transaction views and filters
-- 🧾 **Invoice Tracking** - Invoice management and status tracking
-- 🔄 **Subscription Management** - Recurring payment oversight
-- 📊 **Analytics Dashboard** - Advanced financial insights and reporting
-- ✉️ **Feedback System** - User feedback collection and analytics
-- 📱 **Fully Responsive** - Optimized for mobile, tablet, and desktop
-- ♿ **WCAG 2.1 AA Accessible** - Full keyboard navigation and screen reader support
-- 🎨 **Dark Mode Ready** - Light and dark theme support
+- **Real-time Overview Cards** - Balance, spending, savings, and goals at a glance
+- **Wallet Management** - Multi-currency support and wallet tracking
+- **Cash Flow Analytics** - Interactive charts with time-range filters
+- **Recent Activities** - Transaction history with detailed records
+- **Transaction Management** - Detailed transaction views and filters
+- **Invoice Tracking** - Invoice management and status tracking
+- **Subscription Management** - Recurring payment oversight
+- **Analytics Dashboard** - Advanced financial insights and reporting
+- **Feedback System** - User feedback collection and analytics
+- **Fully Responsive** - Optimized for mobile, tablet, and desktop
+- **WCAG 2.1 AA Accessible** - Full keyboard navigation and screen reader support
+- **Dark Mode Ready** - Light and dark theme support
 
 ---
 
