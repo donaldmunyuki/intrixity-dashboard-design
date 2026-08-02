@@ -411,7 +411,7 @@ test/
 
 ---
 
-## 🔧 Configuration Files
+## Configuration Files
 
 | File | Purpose |
 |------|---------|
@@ -457,7 +457,7 @@ Contributions are welcome! Please follow these guidelines:
 
 ---
 
-## License
+## License Used
 
 This project is licensed under the MIT License - see the LICENSE file for details.
 
